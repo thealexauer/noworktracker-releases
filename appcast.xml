@@ -14,12 +14,12 @@
         <!-- Releases are prepended here by create-dmg.sh -->
 
         <item>
-            <title>Version 2.11.0</title>
-            <sparkle:version>2.11.0</sparkle:version>
-            <pubDate>Thu, 19 Nov 2026 06:46:49 +0000</pubDate>
+            <title>Version 2.12.0</title>
+            <sparkle:version>2.12.0</sparkle:version>
+            <pubDate>Tue, 01 Dec 2026 11:23:34 +0000</pubDate>
             <enclosure
-                url="https://api.github.com/repos/afterworker/noworktracker/releases/assets/766578912"
-                sparkle:edSignature="zcprmLCdIKFuzIBCRFD5m/mpfFon6xsZYZCKbCcbBas4Wi8sb4dhE4vuvTSafgaF959PC9edRSQKqXU6EtQzAA==" length="7794327"
+                url="https://api.github.com/repos/afterworker/noworktracker/releases/assets/817104092"
+                sparkle:edSignature="DqKwLzjwalH+wVrfgG25/2JX+UyJvUZfIzbnFhAi2sqAee3HuVprwRDVZ91SAFtQpiAxcAwRFlHp2EIp+JaEAg==" length="7812045"
                 type="application/octet-stream" />
         </item>
 
